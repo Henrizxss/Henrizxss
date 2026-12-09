@@ -1,25 +1,24 @@
-### Olá, eu sou o Henri e construo algumas coisas
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:7c3aed&height=160&section=header&text=Henri%20Alves&fontSize=40&fontColor=ffffff" alt="Banner">
 
-<div align="left">
-  <a href="https://github.com/Henrizxss">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Henrizxss&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true" />
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Henrizxss&layout=compact&langs_count=7&theme=midnight-purple" />
-  </a>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=A78BFA&center=true&vCenter=true&width=500&lines=Ol%C3%A1%2C+eu+sou+o+Henri;E+construo+algumas+coisas+%F0%9F%9A%80;C%23+%7C+.NET+%7C+React+%7C+Flutter" alt="Typing SVG">
 </div>
 
-<div>
-  <br>
-  <img align="center" alt="Henri-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Henri-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Henri-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Henri-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Henri-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="right" alt="Henri-Gif" src="https://cdn.discordapp.com/attachments/913249754824212532/941037905936281630/Webp.net-resizeimage.gif">
+<br>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,react,js,ts,flutter,html,css,git,vscode&theme=dark" alt="Skills">
 </div>
 
----
+<br>
 
-<div>
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Henrizxss&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ffffff&area=true&hide_border=true" alt="Gráfico de atividade">
+</div>
+
+<br>
+
+<div align="center">
   <a href="https://www.instagram.com/henrizxss/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
   <a href="https://www.twitch.tv/henri_alvess" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white"></a>
   <a href="https://discord.gg/5F8FGgYB" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white"></a>
@@ -29,4 +28,15 @@
 
 <br>
 
-![Snake animation](https://raw.githubusercontent.com/Henrizxss/Henrizxss/output/github-contribution-grid-snake.svg)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Henrizxss/Henrizxss/output/github-snake-dark.svg">
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/Henrizxss/Henrizxss/output/github-snake.svg">
+  </picture>
+</div>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Henrizxss&color=7c3aed&style=flat-square&label=Visitas" alt="Visitas">
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:1e1b4b&height=100&section=footer" alt="Footer">
